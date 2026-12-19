@@ -1,5 +1,7 @@
 # Mimi
 
+**[▶ Live demo](https://mimi-desktop-pet.netlify.app)**
+
 ![Mimi on the desktop](screenshot.png)
 
 Mimi is a tiny pet who lives on your Windows desktop.
