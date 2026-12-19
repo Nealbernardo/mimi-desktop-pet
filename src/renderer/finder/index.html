@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'">
+  <title>Mimi Finder</title>
+  <link rel="stylesheet" href="finder.css">
+</head>
+<body>
+  <!-- search box -->
+  <form id="input-view" class="card" autocomplete="off">
+    <svg class="mag" viewBox="0 0 24 24" aria-hidden="true">
+      <circle cx="10.5" cy="10.5" r="6.5"/><line x1="15.5" y1="15.5" x2="21" y2="21"/>
+    </svg>
+    <input id="q" type="text" maxlength="200" spellcheck="false"
+           placeholder="find my thesis folder · open chrome">
+    <kbd>Enter</kbd>
+  </form>
+
+  <!-- results -->
+  <section id="results-view" class="card hidden">
+    <header>
+      <div>
+        <div class="title" id="title"></div>
+        <div class="sub" id="sub"></div>
+      </div>
+      <button id="close" title="Close (Esc)" aria-label="Close">
+        <svg viewBox="0 0 24 24"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+      </button>
+    </header>
+    <ul id="list"></ul>
+    <div id="empty" class="empty hidden">
+      <svg viewBox="0 0 48 48" aria-hidden="true">
+        <path d="M6 14 a3 3 0 0 1 3 -3 h10 l4 4 h16 a3 3 0 0 1 3 3 v18 a3 3 0 0 1 -3 3 h-30 a3 3 0 0 1 -3 -3 z"/>
+        <line x1="19" y1="23" x2="29" y2="31"/><line x1="29" y1="23" x2="19" y2="31"/>
+      </svg>
+      <p>Nothing found. Try a shorter part of the name.</p>
+    </div>
+    <footer id="hint">↑ ↓ choose · Enter open · Esc close</footer>
+  </section>
+
+  <script type="module" src="finder.js"></script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'">
+  <title>Mimi Settings</title>
+  <link rel="stylesheet" href="settings.css">
+</head>
+<body>
+  <header>
+    <h1>Mimi</h1>
+    <p class="sub">Your silent desktop buddy</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Look</h2>
+      <label class="row">Skin
+        <select id="skin">
+          <option value="robot">Neon Bot</option>
+          <option value="blob">Sprout</option>
+          <option value="cat">Kitty</option>
+          <option value="bunny">Bunny</option>
+          <option value="bear">Bear</option>
+        </select>
+      </label>
+      <div class="row">Color
+        <div class="colors">
+          <div id="swatches" class="swatches"></div>
+          <input type="color" id="color" title="Custom color">
+        </div>
+      </div>
+      <label class="row">Size <span class="value" id="size-val"></span>
+        <input type="range" id="size" min="0.3" max="2" step="0.05">
+      </label>
+    </section>
+
+    <section>
+      <h2>Behaviour</h2>
+      <label class="row">Personality
+        <select id="personality">
+          <option value="balanced">Balanced</option>
+          <option value="playful">Playful</option>
+          <option value="shy">Shy</option>
+          <option value="sleepy">Sleepy / lazy</option>
+          <option value="clingy">Clingy &amp; affectionate</option>
+          <option value="dramatic">Dramatic</option>
+          <option value="energetic">Energetic</option>
+        </select>
+      </label>
+      <label class="row">Activity (animation frequency)
+        <select id="frequency">
+          <option value="low">Calm</option>
+          <option value="normal">Normal</option>
+          <option value="high">Hyper</option>
+        </select>
+      </label>
+      <label class="row">Animation speed <span class="value" id="speed-val"></span>
+        <input type="range" id="speed" min="0.4" max="2.5" step="0.1">
+      </label>
+      <label class="row">Sleep after inactivity <span class="value" id="sleepAfterMinutes-val"></span>
+        <input type="range" id="sleepAfterMinutes" min="1" max="60" step="1">
+      </label>
+      <label class="check"><input type="checkbox" id="randomMovement"> Walk and jump around on her own</label>
+    </section>
+
+    <section>
+      <h2>Helper</h2>
+      <p class="help">Press <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>F</kbd> anywhere (or right-click Mimi) and type what you're looking for. Mimi runs off, finds it and brings it to your desktop. Searching happens only on this PC.</p>
+      <button id="find-now" type="button">Find a folder or file now</button>
+    </section>
+
+    <section>
+      <h2>Desktop</h2>
+      <label class="check"><input type="checkbox" id="visible"> Show Mimi</label>
+      <label class="check"><input type="checkbox" id="alwaysOnTop"> Always on top</label>
+      <label class="check"><input type="checkbox" id="autoLaunch"> Launch when Windows starts</label>
+    </section>
+
+    <div class="buttons">
+      <button id="reset-pos">Bring Mimi to corner</button>
+      <button id="reset-all" class="ghost">Reset all settings</button>
+    </div>
+  </main>
+
+  <script type="module" src="settings.js"></script>
+</body>
+</html>
